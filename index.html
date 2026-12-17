@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#b5122b">
-<title>KEYS BANK | Fictional Banking Demo</title>
+<title>KEYS BANK</title>
 
 <style>
 *{box-sizing:border-box}
@@ -202,7 +202,7 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
 
 <body>
 <header>
- <div class="logo">KEYS BANK <span style="font-size:11px;font-weight:600">DEMO</span></div>
+ <div class="logo">KEYS BANK <span style="font-size:11px;font-weight:600"></span></div>
  <div id="headerUser" style="font-size:12px"></div>
 </header>
 
@@ -210,9 +210,9 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
 
 <!-- LOGIN -->
 <section id="login" class="card">
- <h2>Welcome to the KEYS BANK Demo</h2>
- <p class="notice"><strong>FICTIONAL DEMO — NO REAL BANKING.</strong> This is a presentation only. No real accounts, deposits, cards, or transfers are available.</p>
- <p class="muted">Enter the demo credentials to view the sample interface.</p>
+ <h2>Welcome to KEYS BANK</h2>
+ <p class="notice"><strong>DO NOT SHARE YOUR USER ID.</strong> We will never ask for your card details.</p>
+ <p class="muted">Enter your username and password.</p>
 
  <form id="loginForm">
   <label for="email">Email Address</label>
@@ -233,7 +233,7 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
 
 <!-- BANKING APP -->
 <section id="bankApp" class="hidden">
-  <p class="notice"><strong>FICTIONAL DEMO — NO REAL BANKING.</strong> All balances, account details, and transaction screens are illustrative only.</p>
+  <p class="notice"><strong>WELCOME</strong> All balances</p>
 
  <div class="nav">
   <button type="button" onclick="showPage('home')">Accounts</button>
@@ -250,9 +250,9 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
  <p class="muted">Welcome, Melissa Sollars</p>
 
  <div class="balance">
-  <div class="balance-label">ILLUSTRATIVE SAMPLE BALANCE — NOT REAL FUNDS</div>
+  <div class="balance-label">TOTAL BALANCE</div>
   <div class="amount">$201,000.00</div>
-  <small>Fictional display value only</small>
+  <small>Pending transactions can take 24 hours to update</small>
  </div>
 
  <div class="card">
@@ -304,10 +304,10 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
   <div class="bank-card">
    <div class="card-top">
     <strong style="font-size:20px">KEYS BANK</strong>
-    <span class="visa-logo">DEMO</span>
+    <span class="visa-logo">VISA</span>
    </div>
 
-   <div class="card-number">•••• •••• •••• 0000</div>
+   <div class="card-number">4034 6892 8912 1020</div>
 
    <div class="card-bottom">
     <div>
@@ -320,12 +320,12 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
     </div>
     <div>
      CARD TYPE<br>
-     <strong>NONFUNCTIONAL</strong>
+     <strong>Visa</strong>
     </div>
    </div>
   </div>
 
-  <div class="not-usable">FICTIONAL DEMO CARD — NOT A PAYMENT CARD</div>
+  <div class="not-usable">NOT ACTIVATED</div>
  </div>
 </section>
 
@@ -333,7 +333,7 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
 <section id="deposit" class="page hidden">
  <div class="card">
   <h2>Mobile Deposit</h2>
-  <p class="muted">Select an image to preview the deposit interface.</p>
+  <p class="muted">Select an image to preview the deposit.</p>
 
   <label for="chequeImage">Cheque Image</label>
   <div class="upload">
@@ -358,13 +358,13 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
 <!-- TRANSFER -->
 <section id="transfer" class="page hidden">
  <div class="card">
-  <h2>Demo Transfer Simulation</h2>
-   <div class="notice"><strong>FICTIONAL DEMO — NO MONEY MOVES.</strong> The controls below only demonstrate interface behavior. No transfer can be sent, requested, or verified.</div>
+  <h2>Transfer</h2>
+   <div class="notice"><strong>Move Your Money.</strong>
 
    <label for="transferType">Transfer type</label>
    <select id="transferType">
-    <option value="internal">Internal (demo)</option>
-    <option value="external">External (demo)</option>
+    <option value="internal">Internal</option>
+    <option value="external">External</option>
    </select>
 
    <label for="recipientAccount">Recipient Account Number</label>
@@ -419,7 +419,7 @@ footer{text-align:center;color:#999;font-size:11px;padding:22px}
 </section>
 </main>
 
-<footer>KEYS BANK — FICTIONAL DEMO ONLY. NOT A BANK. NO REAL ACCOUNTS, DEPOSITS, PAYMENT CARDS, OR TRANSFERS.</footer>
+<footer>KEYS BANK</footer>
 
 <script>
 /* Demo credentials (case-insensitive email):
@@ -444,7 +444,7 @@ loginForm.addEventListener('submit', function(event){
   loginMessage.textContent = '';
 
   if(email !== 'melissasollars@aol.com' || password !== 'Keys2026!'){
-    loginMessage.textContent = 'Demo sign-in details do not match.';
+    loginMessage.textContent = 'sign-in details do not match.';
     loginMessage.style.color = '#c53030';
     return false;
   }
@@ -464,7 +464,7 @@ function simulateTransfer(){
   const errorText = document.getElementById('transferErrorText');
 
   // Build the attention-grabbing error message
-  errorText.textContent = label + ' demo transaction failed. Action Required. Visit a branch. DEMO ONLY — no transfer was submitted or processed.';
+  errorText.textContent = label + ' transaction failed. Action Required. Visit a branch.';
 
   // Show the red error box (only after button click)
   errorBox.classList.remove('show');
